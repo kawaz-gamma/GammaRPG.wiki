@@ -1,0 +1,1 @@
+Gamma RPGの開発Wikiです．
